@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshMart Supermarket - Fresh Products Delivered</title>
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- STICKY HEADER -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-basket-shopping"></i> Fresh<span>Mart</span>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                    <li class="nav-item">
+                        <a href="products.html" class="nav-link">Shop <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="products.html">Fresh Vegetables</a></li>
+                            <li><a href="products.html">Organic Fruits</a></li>
+                            <li><a href="products.html">Dairy & Eggs</a></li>
+                            <li><a href="products.html">Bakery & Bread</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#" class="cart-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-badge">3</span>
+                </a>
+                <div class="hamburger" id="hamburgerBtn">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Fresh & Organic <span>Food</span> Daily At Your Doorstep</h1>
+                <p>Enjoy premium organic groceries harvested fresh daily from local sustainable farms. Experience farm-to-table freshness without compromises.</p>
+                <div class="hero-btns">
+                    <a href="products.html" class="btn btn-primary">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="about.html" class="btn btn-outline" style="border-color: #fff; color: #fff;">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KEY HIGHLIGHTS / FEATURES -->
+    <section class="container">
+        <div class="features-container">
+            <div class="feature-card">
+                <i class="fa-solid fa-truck-fast"></i>
+                <h3>Free Fast Delivery</h3>
+                <p>On all orders above $50. Packaged beautifully and delivered cold.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fa-solid fa-seedling"></i>
+                <h3>100% Organic</h3>
+                <p>Certified healthy foods straight from the local chemical-free farms.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fa-solid fa-wallet"></i>
+                <h3>Secure Payment</h3>
+                <p>Multiple simple safe payment methods accepted at Checkout.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SHOP CATEGORIES -->
+    <section class="container section-padding">
+        <h2 class="section-title">Shop by <span>Categories</span></h2>
+        <p class="section-subtitle">Browse through our meticulously curated list of organic foods, pantry essentials, and fresh items.</p>
+        
+        <div class="category-grid">
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="https://images.unsplash.com/photo-1573244514396-73b778fe8e45?auto=format&fit=crop&w=400&q=80" alt="Fresh Vegetables">
+                </div>
+                <h3>Fresh Vegetables</h3>
+            </div>
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="https://images.unsplash.com/photo-1619546813926-a78fa6372cd2?auto=format&fit=crop&w=400&q=80" alt="Organic Fruits">
+                </div>
+                <h3>Organic Fruits</h3>
+            </div>
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&w=400&q=80" alt="Dairy & Eggs">
+                </div>
+                <h3>Dairy & Eggs</h3>
+            </div>
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80" alt="Bakery Items">
+                </div>
+                <h3>Bakery & Bread</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- SPECIAL OFFER BANNERS -->
+    <section class="offers-section section-padding">
+        <div class="container">
+            <div class="offers-grid">
+                <div class="offer-banner one">
+                    <div class="offer-text">
+                        <span class="badge badge-sale">Limited Time</span>
+                        <h3 style="margin-top: 10px;">Fresh Farm Veggies</h3>
+                        <p>Get up to 30% Off on all organic vegetables today.</p>
+                        <a href="products.html" class="btn btn-accent">Order Now</a>
+                    </div>
+                </div>
+                <div class="offer-banner two">
+                    <div class="offer-text">
+                        <span class="badge badge-sale">Weekend Special</span>
+                        <h3 style="margin-top: 10px;">Artisanal Cheese</h3>
+                        <p>Experience gourmet dairy selections at local prices.</p>
+                        <a href="products.html" class="btn btn-accent">Explore Deal</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="container section-padding">
+        <h2 class="section-title">What Our <span>Customers Say</span></h2>
+        <p class="section-subtitle">We build lifelong community trust. See why hundreds of families depend on us daily.</p>
+        
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <i class="fa-solid fa-quote-right quote"></i>
+                <p>"The vegetable freshness is unmatched! I order weekly and delivery has always been fast, arriving on my doorstep cold and crisp."</p>
+                <div class="customer-info">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80" alt="Sarah J.">
+                    <div>
+                        <h4>Sarah Jenkins</h4>
+                        <span>Verified Customer</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <i class="fa-solid fa-quote-right quote"></i>
+                <p>"Organic food can be overpriced, but FreshMart manages to supply the best local farm harvests at highly affordable pricing!"</p>
+                <div class="customer-info">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="James L.">
+                    <div>
+                        <h4>James Larson</h4>
+                        <span>Verified Customer</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <i class="fa-solid fa-quote-right quote"></i>
+                <p>"Their customer support team is extremely friendly. They refunded me instantly for an item that accidentally sold out!"</p>
+                <div class="customer-info">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=150&q=80" alt="Elena R.">
+                    <div>
+                        <h4>Elena Rostova</h4>
+                        <span>Loyal Member</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER SIGNUP -->
+    <section class="newsletter-section section-padding">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Join the Fresh Club</h2>
+                <p>Subscribe to our regular weekly newsletter to receive exclusive deals, cooking recipes, and $10 off your first purchase.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing to FreshMart!');">
+                    <input type="email" placeholder="Your Email Address" required>
+                    <button type="submit" class="btn btn-accent">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">
+                        <i class="fa-solid fa-basket-shopping"></i> Fresh<span>Mart</span>
+                    </a>
+                    <p>Your friendly neighborhood market bringing you high-quality agricultural products and premium everyday essentials.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" class="social-icon" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://instagram.com" class="social-icon" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://twitter.com" class="social-icon" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Shop Products</a></li>
+                        <li><a href="gallery.html">Store Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>We Accept</h3>
+                    <p>Secure global transactions with industry-standard payment gateways.</p>
+                    <div class="payment-methods">
+                        <i class="fa-brands fa-cc-visa"></i>
+                        <i class="fa-brands fa-cc-mastercard"></i>
+                        <i class="fa-brands fa-cc-paypal"></i>
+                        <i class="fa-brands fa-cc-apple-pay"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FreshMart Supermarket. All Rights Reserved.</p>
+                <p>Designed with <i class="fa-solid fa-heart" style="color: var(--accent);"></i> for Healthy living.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP BUTTON -->
+    <a href="#" class="back-to-top"><i class="fa-solid fa-arrow-up"></i></a>
+
+    <!-- MOBILE MENU INTERACTION SCRIPT -->
+    <script>
+        const hamburgerBtn = document.getElementById('hamburgerBtn');
+        const navMenu = document.getElementById('navMenu');
+
+        hamburgerBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

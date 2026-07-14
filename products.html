@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Shop - FreshMart Supermarket</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- STICKY HEADER -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-basket-shopping"></i> Fresh<span>Mart</span>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                    <li class="nav-item">
+                        <a href="products.html" class="nav-link active">Shop <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="products.html">Fresh Vegetables</a></li>
+                            <li><a href="products.html">Organic Fruits</a></li>
+                            <li><a href="products.html">Dairy & Eggs</a></li>
+                            <li><a href="products.html">Bakery & Bread</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#" class="cart-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-badge" id="cartCount">3</span>
+                </a>
+                <div class="hamburger" id="hamburgerBtn">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SHOPPING PORTAL -->
+    <section class="container section-padding">
+        <h2 class="section-title" style="text-align: left;">Explore <span>Our Products</span></h2>
+        <p class="section-subtitle" style="text-align: left; margin-left: 0; margin-bottom: 40px;">Fresh, seasonal selections sourced directly from agricultural producers.</p>
+
+        <div class="shop-layout">
+            <!-- SIDEBAR FILTER -->
+            <aside class="sidebar">
+                <div class="sidebar-title">Categories</div>
+                <ul class="sidebar-list">
+                    <li><a href="#">All Categories <span>(45)</span></a></li>
+                    <li><a href="#" style="color: var(--primary); font-weight: 600;">Organic Fruits <span>(12)</span></a></li>
+                    <li><a href="#">Fresh Vegetables <span>(15)</span></a></li>
+                    <li><a href="#">Dairy & Eggs <span>(8)</span></a></li>
+                    <li><a href="#">Bakery & Bread <span>(10)</span></a></li>
+                </ul>
+            </aside>
+
+            <!-- PRODUCTS GRID -->
+            <main class="products-grid">
+                <!-- Card 1 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1619546813926-a78fa6372cd2?auto=format&fit=crop&w=400&q=80" alt="Fresh Strawberries">
+                        <span class="product-tag badge badge-sale">-10%</span>
+                    </div>
+                    <div class="product-details">
+                        <div class="product-category">Organic Fruits</div>
+                        <h3 class="product-title">Fresh Sweet Strawberries</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="product-price-action">
+                            <div class="price"><span class="old-price">$4.99</span>$4.49 <span style="font-size: 0.8rem; color: var(--gray); font-weight: normal;">/ lb</span></div>
+                            <button class="btn btn-primary add-to-cart-btn" style="padding: 8px 15px; border-radius: 8px;"><i class="fa-solid fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+               <!-- Card 2 (Updated Banana Image) -->
+<div class="product-card">
+    <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=400&q=80" alt="Organic Bananas">
+    </div>
+    <div class="product-details">
+        <div class="product-category">Organic Fruits</div>
+        <h3 class="product-title">Premium Sweet Bananas</h3>
+        <div class="product-rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+        </div>
+        <div class="product-price-action">
+            <div class="price">$1.89 <span style="font-size: 0.8rem; color: var(--gray); font-weight: normal;">/ lb</span></div>
+            <button class="btn btn-primary add-to-cart-btn" style="padding: 8px 15px; border-radius: 8px;"><i class="fa-solid fa-cart-plus"></i></button>
+        </div>
+    </div>
+</div>
+
+                <!-- Card 3 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1597362925123-77861d3fbac7?auto=format&fit=crop&w=400&q=80" alt="Fresh Tomatoes">
+                    </div>
+                    <div class="product-details">
+                        <div class="product-category">Fresh Vegetables</div>
+                        <h3 class="product-title">Ripe Vine Tomatoes</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <div class="product-price-action">
+                            <div class="price">$2.49 <span style="font-size: 0.8rem; color: var(--gray); font-weight: normal;">/ lb</span></div>
+                            <button class="btn btn-primary add-to-cart-btn" style="padding: 8px 15px; border-radius: 8px;"><i class="fa-solid fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=400&q=80" alt="Organic Milk">
+                        <span class="product-tag badge badge-sale">-15%</span>
+                    </div>
+                    <div class="product-details">
+                        <div class="product-category">Dairy & Eggs</div>
+                        <h3 class="product-title">Organic Farm Fresh Whole Milk</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="product-price-action">
+                            <div class="price"><span class="old-price">$4.50</span>$3.80 <span style="font-size: 0.8rem; color: var(--gray); font-weight: normal;">/ bottle</span></div>
+                            <button class="btn btn-primary add-to-cart-btn" style="padding: 8px 15px; border-radius: 8px;"><i class="fa-solid fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80" alt="Sourdough Bread">
+                    </div>
+                    <div class="product-details">
+                        <div class="product-category">Bakery & Bread</div>
+                        <h3 class="product-title">Artisanal Organic Sourdough</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="product-price-action">
+                            <div class="price">$5.25 <span style="font-size: 0.8rem; color: var(--gray); font-weight: normal;">/ loaf</span></div>
+                            <button class="btn btn-primary add-to-cart-btn" style="padding: 8px 15px; border-radius: 8px;"><i class="fa-solid fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1518063319789-7217e6706b04?auto=format&fit=crop&w=400&q=80" alt="Free Range Eggs">
+                    </div>
+                    <div class="product-details">
+                        <div class="product-category">Dairy & Eggs</div>
+                        <h3 class="product-title">Grade-A Farm Free Range Eggs</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="product-price-action">
+                            <div class="price">$4.15 <span style="font-size: 0.8rem; color: var(--gray); font-weight: normal;">/ 12-pack</span></div>
+                            <button class="btn btn-primary add-to-cart-btn" style="padding: 8px 15px; border-radius: 8px;"><i class="fa-solid fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">
+                        <i class="fa-solid fa-basket-shopping"></i> Fresh<span>Mart</span>
+                    </a>
+                    <p>Your friendly neighborhood market bringing you high-quality agricultural products and premium everyday essentials.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" class="social-icon" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://instagram.com" class="social-icon" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://twitter.com" class="social-icon" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Shop Products</a></li>
+                        <li><a href="gallery.html">Store Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>We Accept</h3>
+                    <p>Secure global transactions with industry-standard payment gateways.</p>
+                    <div class="payment-methods">
+                        <i class="fa-brands fa-cc-visa"></i>
+                        <i class="fa-brands fa-cc-mastercard"></i>
+                        <i class="fa-brands fa-cc-paypal"></i>
+                        <i class="fa-brands fa-cc-apple-pay"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FreshMart Supermarket. All Rights Reserved.</p>
+                <p>Designed with <i class="fa-solid fa-heart" style="color: var(--accent);"></i> for Healthy living.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <a href="#" class="back-to-top"><i class="fa-solid fa-arrow-up"></i></a>
+
+    <script>
+        const hamburgerBtn = document.getElementById('hamburgerBtn');
+        const navMenu = document.getElementById('navMenu');
+        const cartCount = document.getElementById('cartCount');
+        const addToCartBtns = document.querySelectorAll('.add-to-cart-btn');
+
+        // Toggle nav menu
+        hamburgerBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Fake add-to-cart action with badge update
+        let currentCount = 3;
+        addToCartBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                currentCount++;
+                cartCount.innerText = currentCount;
+                alert('Item successfully added to cart!');
+            });
+        });
+    </script>
+</body>
+</html>

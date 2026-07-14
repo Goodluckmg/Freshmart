@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - FreshMart Supermarket</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- STICKY HEADER -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-basket-shopping"></i> Fresh<span>Mart</span>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link active">About Us</a></li>
+                    <li class="nav-item">
+                        <a href="products.html" class="nav-link">Shop <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="products.html">Fresh Vegetables</a></li>
+                            <li><a href="products.html">Organic Fruits</a></li>
+                            <li><a href="products.html">Dairy & Eggs</a></li>
+                            <li><a href="products.html">Bakery & Bread</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#" class="cart-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-badge">3</span>
+                </a>
+                <div class="hamburger" id="hamburgerBtn">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ABOUT HERO BANNER -->
+    <section class="about-hero">
+        <div class="container">
+            <h1>Our Mission & Heritage</h1>
+            <p>Rooted in health, community, and fresh organic living since 2012.</p>
+        </div>
+    </section>
+
+    <!-- STORY SECTION (TWO COLUMN LAYOUT) -->
+    <section class="container section-padding">
+        <div class="about-row">
+            <div class="about-content">
+                <h2>Nurturing Communities With <span>Clean Food</span></h2>
+                <p>FreshMart was established with a singular, simple mission: to connect modern, busy local families with clean, wholesome, farm-fresh organic food at fair prices.</p>
+                <p>Over the past decade, we have built a trusted network of sustainable local family farmers who cultivate fruits and vegetables using planet-friendly farming methods. We test all incoming inventory for pesticide levels and source everything direct to preserve taste and shelf-life.</p>
+                <a href="contact.html" class="btn btn-primary">Visit Our Store</a>
+            </div>
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=600&q=80" alt="Fresh vegetable counter">
+            </div>
+        </div>
+    </section>
+
+    <!-- VALUES SECTION (THREE COLUMN LAYOUT) -->
+    <section style="background-color: var(--white);" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Our Core <span>Values</span></h2>
+            <p class="section-subtitle">The building blocks of our healthy retail marketplace standards.</p>
+            
+            <div class="testimonial-grid">
+                <div class="testimonial-card" style="text-align: center;">
+                    <i class="fa-solid fa-heart" style="font-size: 3rem; color: var(--accent); margin-bottom: 20px;"></i>
+                    <h3 style="margin-bottom: 15px;">Community Focus</h3>
+                    <p>We actively coordinate food drives, donate daily excess supply to shelter organizations, and source locally first to uplift family farms.</p>
+                </div>
+                <div class="testimonial-card" style="text-align: center;">
+                    <i class="fa-solid fa-leaf" style="font-size: 3rem; color: var(--primary); margin-bottom: 20px;"></i>
+                    <h3 style="margin-bottom: 15px;">Sustainability</h3>
+                    <p>We're dedicated to zero-waste packaging, plastic bag-free lanes, and reducing our transportation footprints wherever we can.</p>
+                </div>
+                <div class="testimonial-card" style="text-align: center;">
+                    <i class="fa-solid fa-shield-halved" style="font-size: 3rem; color: var(--accent); margin-bottom: 20px;"></i>
+                    <h3 style="margin-bottom: 15px;">Certified Quality</h3>
+                    <p>Every vegetable shipment, fruit load, and processed container is tested and vetted to confirm authentic pesticide-free harvesting.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEAM SECTION -->
+    <section class="container section-padding">
+        <h2 class="section-title">Meet Our <span>Team Leaders</span></h2>
+        <p class="section-subtitle">The passionate minds driving fresh organic logistics forward.</p>
+        
+        <div class="team-grid">
+            <div class="team-card">
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=300&q=80" alt="Johnathan Miller">
+                <div class="team-info">
+                    <h4>Johnathan Miller</h4>
+                    <p>Founder & Managing Director</p>
+                </div>
+            </div>
+            <div class="team-card">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80" alt="Audrey Vance">
+                <div class="team-info">
+                    <h4>Audrey Vance</h4>
+                    <p>Head Agronomist & Sourcing Officer</p>
+                </div>
+            </div>
+            <div class="team-card">
+                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=300&q=80" alt="Carlos Ruiz">
+                <div class="team-info">
+                    <h4>Carlos Ruiz</h4>
+                    <p>Logistics & Delivery Manager</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">
+                        <i class="fa-solid fa-basket-shopping"></i> Fresh<span>Mart</span>
+                    </a>
+                    <p>Your friendly neighborhood market bringing you high-quality agricultural products and premium everyday essentials.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" class="social-icon" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://instagram.com" class="social-icon" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://twitter.com" class="social-icon" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Shop Products</a></li>
+                        <li><a href="gallery.html">Store Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>We Accept</h3>
+                    <p>Secure global transactions with industry-standard payment gateways.</p>
+                    <div class="payment-methods">
+                        <i class="fa-brands fa-cc-visa"></i>
+                        <i class="fa-brands fa-cc-mastercard"></i>
+                        <i class="fa-brands fa-cc-paypal"></i>
+                        <i class="fa-brands fa-cc-apple-pay"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FreshMart Supermarket. All Rights Reserved.</p>
+                <p>Designed with <i class="fa-solid fa-heart" style="color: var(--accent);"></i> for Healthy living.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <a href="#" class="back-to-top"><i class="fa-solid fa-arrow-up"></i></a>
+
+    <script>
+        const hamburgerBtn = document.getElementById('hamburgerBtn');
+        const navMenu = document.getElementById('navMenu');
+
+        hamburgerBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
